@@ -1,5 +1,7 @@
 import os
 
+import utils.transport
+import utils.session
 lib_path = 'payment_router/src/lib.rs'
 test_path = 'payment_router/src/test.rs'
 
